@@ -83,11 +83,12 @@ export default function TipsPage() {
       {/* Navigation */}
       <nav className="bg-gray-900 text-white p-4 shadow-lg">
         <div className="container mx-auto flex justify-between items-center">
-          <Link href="/" className="text-2xl font-bold">🔧 Wit-Wrench</Link>
+          <Link href="/" className="text-2xl font-bold hover:text-blue-400 transition">🔧 Wit-Wrench</Link>
           <div className="space-x-6">
             <Link href="/" className="hover:text-blue-400">Home</Link>
             <Link href="/mechanics" className="hover:text-blue-400">Find Mechanics</Link>
-            <Link href="/ai-assistant" className="hover:text-blue-400">AI Assistant</Link>
+            <Link href="/ai-assistant" className="hover:text-blue-400">Willy AI</Link>
+            <Link href="/community" className="hover:text-blue-400">Community</Link>
             <Link href="/tips" className="text-blue-400">Pro Tips</Link>
           </div>
         </div>
